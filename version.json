@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/Boostryx/getter-releases/releases/download/v1.0.0/Getter-v1.0.0.apk",
+  "apkSha256": "A9A6B25FA498CDFCEF50F60D0AAB97F578F95413947314060E2E334E13CD9B5C",
+  "changelog": "• Initial public release of Getter",
+  "mandatory": false,
+  "releasePageUrl": "https://github.com/Boostryx/getter-releases/releases/tag/v1.0.0"
+}
