@@ -16,8 +16,6 @@
 
 ## Screenshots
 
-> *Tip: Upload your 6 screenshots to a `screenshots/` folder in this repository using the filenames below so they render side-by-side automatically on GitHub.*
-
 | Downloads & Progress | Multi-Thread File Probe | Live Segment Telemetry |
 | :---: | :---: | :---: |
 | ![Downloads Tab](screenshots/downloads.jpg) | ![Pre-Flight Probe](screenshots/preflight.jpg) | ![Download Details](screenshots/details.jpg) |
