@@ -70,7 +70,7 @@ Core workflows have been extensively tested, though Android OEMs and websites va
 ## Support Development
 
 If Getter saves you time, you can support ongoing development here:
-- **[Support Getter on Gumroad](https://boostryx.gumroad.com/l/getter)** *(includes a thank-you Supporter Key that unlocks bonus OLED themes and custom fonts inside Appearance)*
+- **[Support Getter on Gumroad](https://boostryx.gumroad.com/l/getter)** *(includes a thank-you Supporter Key that unlocks a little gift.)*
 
 ---
 
