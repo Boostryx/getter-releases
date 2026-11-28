@@ -2,7 +2,7 @@
   "versionCode": 2,
   "versionName": "1.1.0",
   "apkUrl": "https://github.com/Boostryx/getter-releases/releases/download/v1.1.0/Getter-v1.1.0.apk",
-  "apkSha256": "CBBA30D9B5D17A80C8A868D58A34CC5CD242B6574AA121814E1DDE0C4AE41A35",
+  "apkSha256": "775B7135BFE277E983145B802C192C1F5979DB1A1F71203B05C1BC03BC493EF3",
   "changelog": "Live VLC streaming for direct, YouTube 1080p, HLS, and torrent downloads and Faster multi-threaded YouTube 1080p downloads, Thumbnail cache and sequential streaming fixes",
   "mandatory": false,
   "releasePageUrl": "https://github.com/Boostryx/getter-releases/releases/tag/v1.1.0"
