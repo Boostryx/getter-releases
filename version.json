@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/Boostryx/getter-releases/releases/download/v1.2.0/Getter-v1.2.0.apk",
-  "apkSha256": "9746A7027E0556B858EB22E4560F2E44EE26689986664A608E8B1C7076E8164D",
-  "changelog": "• Overhauled media sniffer, extractor & downloader\n• 5–10x faster torrent downloads\n• Torrent scheduling & reliable scheduled downloads\n• New themes, fonts, and general stability fixes",
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/Boostryx/getter-releases/releases/download/v1.2.1/Getter-v1.2.1.apk",
+  "apkSha256": "301AEFD37B06D4F1CA591AF24F9CDBF6E57D27E4065D213B73FB334980D3CA66",
+  "changelog": "• Added Storage Manager in Settings\n• Browser now respects DNS settings from Settings\n• Fixed colliding text and overlapping UI bugs",
   "mandatory": false,
-  "releasePageUrl": "https://github.com/Boostryx/getter-releases/releases/tag/v1.2.0"
+  "releasePageUrl": "https://github.com/Boostryx/getter-releases/releases/tag/v1.2.1"
 }
