@@ -6,7 +6,8 @@
 
 ## Download
 
-- **[Download Latest APK (v1.1.0)](https://github.com/Boostryx/getter-releases/releases/latest)**
+- **[Download Latest APK](https://github.com/Boostryx/getter-releases/releases/latest)**
+- **Source Code:** [Boostryx/getter](https://github.com/Boostryx/getter) (GPL-3.0)
 - **Requires:** Android 8.0+ (API 26+) · Universal APK (`arm64-v8a`, `armeabi-v7a`, `x86_64`)
 - **Recommended Player for Live Streaming:** [VLC for Android](https://play.google.com/store/apps/details?id=org.videolan.vlc)
 
@@ -18,11 +19,11 @@
 
 | Downloads & Progress | Multi-Thread File Probe | Live Segment Telemetry |
 | :---: | :---: | :---: |
-| ![Downloads Tab](screenshots/downloads.jpg) | ![Pre-Flight Probe](screenshots/preflight.jpg) | ![Download Details](screenshots/details.jpg) |
+| <img src="screenshots/downloads.jpg" width="240" alt="Downloads Tab" /> | <img src="screenshots/preflight.jpg" width="240" alt="Pre-Flight Probe" /> | <img src="screenshots/details.jpg" width="240" alt="Download Details" /> |
 
 | Built-In Browser | Ad & Popup Shield | Quick Settings |
 | :---: | :---: | :---: |
-| ![Built-in Browser](screenshots/browser.jpg) | ![Ad & Popup Shield](screenshots/adshield.jpg) | ![Settings](screenshots/settings.jpg) |
+| <img src="screenshots/browser.jpg" width="240" alt="Built-in Browser" /> | <img src="screenshots/adshield.jpg" width="240" alt="Ad & Popup Shield" /> | <img src="screenshots/settings.jpg" width="240" alt="Settings" /> |
 
 ---
 
@@ -51,8 +52,8 @@
 
 ## About the Developer
 
-Getter was built from scratch by a **solo 17-year-old developer**, taking 2 months to reach `v1.0.0` and continuing with `v1.1.0`.  
-While AI tools were used to accelerate development, **the architecture, core engine logic, feature design, edge-case debugging, and UI/UX decisions were planned and driven by me**—not blind vibe-coding.
+Getter is built and maintained from scratch by a **solo 17-year-old developer**, taking 2 months to reach `v1.0.0` and continuing to improve with each release.  
+AI tools were used to help write code faster, but **the main hard work—planning, architecture, core engine logic, testing, edge-case debugging, and UI/UX design—was all done by me**.
 
 ---
 
@@ -60,15 +61,16 @@ While AI tools were used to accelerate development, **the architecture, core eng
 
 Core workflows have been extensively tested, though Android OEMs and websites vary widely—if you spot a bug, stall, or UI glitch, please open an issue in the **[Issues](https://github.com/Boostryx/getter-releases/issues)** tab with:
 1. Your **device model** and **Android version**
-2. Your **Getter version** (e.g. `v1.1.0`)
+2. Your **Getter version** (e.g. `v1.2.0`)
 3. **Steps to reproduce** (or screenshots)
 
 ---
 
 ## Support Development
 
-If Getter saves you time, you can support ongoing development here:
-- **[Support Getter on Gumroad](https://boostryx.gumroad.com/l/getter)** *(includes a thank-you Supporter Key that unlocks a little gift.)*
+Every feature in Getter is **100% unlocked by default** for everyone—no supporter keys, paywalls, or locked perks.  
+If Getter saves you time, donating helps me maintain the app and keep improving it:
+- **[Support Getter on Gumroad](https://boostryx.gumroad.com/l/getter)**
 
 ---
 
