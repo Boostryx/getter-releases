@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/Boostryx/getter-releases/releases/download/v1.1.0/Getter-v1.1.0.apk",
-  "apkSha256": "775B7135BFE277E983145B802C192C1F5979DB1A1F71203B05C1BC03BC493EF3",
-  "changelog": "Live VLC streaming for direct, YouTube 1080p, HLS, and torrent downloads and Faster multi-threaded YouTube 1080p downloads, Thumbnail cache and sequential streaming fixes",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/Boostryx/getter-releases/releases/download/v1.2.0/Getter-v1.2.0.apk",
+  "apkSha256": "9746A7027E0556B858EB22E4560F2E44EE26689986664A608E8B1C7076E8164D",
+  "changelog": "• Overhauled media sniffer, extractor & downloader\n• 5–10x faster torrent downloads\n• Torrent scheduling & reliable scheduled downloads\n• New themes, fonts, and general stability fixes",
   "mandatory": false,
-  "releasePageUrl": "https://github.com/Boostryx/getter-releases/releases/tag/v1.1.0"
+  "releasePageUrl": "https://github.com/Boostryx/getter-releases/releases/tag/v1.2.0"
 }
