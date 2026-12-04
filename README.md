@@ -31,17 +31,33 @@ No ads · No tracking · No paywalls
 
 <div align="center">
 
-| Downloads | Torrents |
-| :---: | :---: |
-| <img src="screenshots/downloads.jpg" width="380" alt="Downloads list with live progress" /> | <img src="screenshots/torrents.jpg" width="380" alt="Torrents downloading and seeding" /> |
+**Downloads**
 
-| Live Download Map | Ad & Popup Shield |
-| :---: | :---: |
-| <img src="screenshots/details.jpg" width="380" alt="Per-connection download map" /> | <img src="screenshots/browser.jpg" width="380" alt="Ad and popup shield in the built-in browser" /> |
+<img src="screenshots/downloads.jpg" width="420" alt="Downloads list with live progress" />
 
-| Settings |
-| :---: |
-| <img src="screenshots/settings.jpg" width="380" alt="Settings screen" /> |
+<br />
+
+**Torrents**
+
+<img src="screenshots/torrents.jpg" width="420" alt="Torrents downloading and seeding" />
+
+<br />
+
+**Live Download Map**
+
+<img src="screenshots/details.jpg" width="420" alt="Per-connection download map" />
+
+<br />
+
+**Ad & Popup Shield**
+
+<img src="screenshots/browser.jpg" width="420" alt="Ad and popup shield in the built-in browser" />
+
+<br />
+
+**Settings**
+
+<img src="screenshots/settings.jpg" width="420" alt="Settings screen" />
 
 </div>
 
